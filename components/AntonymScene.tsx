@@ -79,7 +79,7 @@ function SizeScene({ isA }: { isA: boolean }) {
           x: isA ? 0 : 12,
         }}
         transition={{ type: 'spring', stiffness: 260, damping: 18 }}
-        style={{ originX: '105px', originY: '134px' }}
+        style={{ transformOrigin: '105px 134px' }}
       >
         {/* Shadow */}
         <ellipse cx="105" cy="134" rx="46" ry="7" fill="rgba(15,23,42,0.08)" />
@@ -153,7 +153,7 @@ function TemperatureScene({ isA }: { isA: boolean }) {
           <motion.g
             animate={{ rotate: 360 }}
             transition={{ duration: 18, repeat: Infinity, ease: 'linear' }}
-            style={{ originX: '120px', originY: '78px' }}
+            style={{ transformOrigin: '120px 78px' }}
           >
             {[0, 45, 90, 135, 180, 225, 270, 315].map((deg) => (
               <line
@@ -559,7 +559,7 @@ function DoorStateScene({ isA }: { isA: boolean }) {
         initial={false}
         animate={{ opacity: isA ? 1 : 0, scale: isA ? 1 : 0.7 }}
         transition={{ duration: 0.3 }}
-        style={{ originX: '120px', originY: '84px' }}
+        style={{ transformOrigin: '120px 84px' }}
       >
         <circle cx="120" cy="76" r="48" fill="#FEF08A" opacity="0.65" />
         <circle cx="96" cy="84" r="10" fill="#FACC15" />
@@ -590,7 +590,7 @@ function DoorStateScene({ isA }: { isA: boolean }) {
         initial={false}
         animate={{ rotate: isA ? -55 : 0 }}
         transition={{ type: 'spring', stiffness: 220, damping: 18 }}
-        style={{ originX: '68px', originY: '84px' }}
+        style={{ transformOrigin: '68px 84px' }}
       >
         <path
           d="M 68 84 L 68 60 Q 68 46 84 46 L 156 46 Q 172 46 172 60 L 172 84 Z"
@@ -618,7 +618,7 @@ function WeightScene({ isA }: { isA: boolean }) {
         initial={false}
         animate={{ rotate: isA ? -13 : 13 }}
         transition={{ type: 'spring', stiffness: 210, damping: 16 }}
-        style={{ originX: '120px', originY: '104px' }}
+        style={{ transformOrigin: '120px 104px' }}
       >
         <rect
           x="32"
@@ -866,7 +866,7 @@ function LightScene({ isA }: { isA: boolean }) {
           scale: isA ? 1 : 0.6,
         }}
         transition={{ duration: 0.3 }}
-        style={{ originX: '120px', originY: '76px' }}
+        style={{ transformOrigin: '120px 76px' }}
       >
         <circle cx="120" cy="76" r="52" fill="#FEF08A" opacity="0.55" />
         {[0, 45, 90, 135, 180, 225, 270, 315].map((deg) => (
@@ -954,7 +954,7 @@ function LengthScene({ isA }: { isA: boolean }) {
         initial={false}
         animate={{ scaleX: isA ? 1 : 0.44 }}
         transition={{ type: 'spring', stiffness: 220, damping: 18 }}
-        style={{ originX: '34px', originY: '72px' }}
+        style={{ transformOrigin: '34px 72px' }}
       >
         {/* Eraser */}
         <rect x="34" y="60" width="16" height="24" rx="4" fill="#FB7185" />
